@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#39FF88"
+backgroundColor = "#0B0E11"
+secondaryBackgroundColor = "#151A21"
+textColor = "#E6EDF3"
+
+[server]
+# Listen on this computer only, so others on the network cannot start scans.
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,9 @@
+# Runtime dependencies. Upper bounds block untested major releases.
+streamlit>=1.40,<2.0
+requests>=2.32,<3.0
+pandas>=2.2,<4.0
+plotly>=5.24,<7.0
+reportlab>=4.2,<6.0
+python-dotenv>=1.0,<2.0
+cryptography>=43
+# Nmap is a system program (not a pip package). It is called through subprocess.
